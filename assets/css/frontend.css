@@ -1,0 +1,384 @@
+/* Frontend Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Search Form */
+.mb-search-form {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 20px;
+    margin-bottom: 40px;
+}
+
+.search-form-hero {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.search-form-hero h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.search-form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.search-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.search-field label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.search-field input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-search {
+    padding: 12px 30px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-search:hover {
+    background: #0056b3;
+}
+
+/* Featured Places */
+.mb-featured-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.mb-featured-section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.featured-places-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.featured-place-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.featured-place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.place-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.place-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0e0e0;
+    color: #999;
+}
+
+.place-info {
+    padding: 15px;
+}
+
+.place-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.neighborhood {
+    color: #666;
+    margin: 5px 0 10px 0;
+    font-size: 14px;
+}
+
+.place-features {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.place-price {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.price {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 20px;
+}
+
+.period {
+    color: #999;
+    font-size: 14px;
+}
+
+.btn-view-details {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.btn-view-details:hover {
+    background: #0056b3;
+}
+
+/* Listings Page */
+.mb-listings {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.listings-header {
+    margin-bottom: 30px;
+}
+
+.listings-filters {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.filter-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.filter-field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.btn-filter {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-filter:hover {
+    background: #0056b3;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.place-listing-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.place-card-image {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.place-card-info {
+    padding: 15px;
+}
+
+.place-card-info h3 {
+    margin: 0 0 5px 0;
+}
+
+.card-features {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+}
+
+.card-price {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+}
+
+.amount {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 18px;
+}
+
+.unit {
+    color: #999;
+    font-size: 12px;
+}
+
+.btn-details {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: background 0.3s;
+}
+
+.btn-details:hover {
+    background: #0056b3;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Availability Calendar */
+.simple-calendar {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 8px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.calendar-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.calendar-day.available {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.calendar-day.available:hover {
+    background: #c3e6cb;
+    transform: scale(1.05);
+}
+
+.calendar-day.booked {
+    background: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+    opacity: 0.7;
+}
+
+.day-status {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.day-num {
+    font-size: 13px;
+}
