@@ -1,11 +1,11 @@
 <?php
 /**
- * Plugin Name: Mark Booking
- * Plugin URI: https://github.com/markbooking/plugin
+ * Plugin Name: Markh Booking
+ * Plugin URI: https://github.com/naveedulhaq668-boop/markhbook-wp-booking-engine
  * Description: Complete booking engine for accommodations with WooCommerce checkout integration. Manage properties, availability, and reservations all from your WordPress admin.
  * Version: 1.0.0
- * Author: Naveed-ul-haq
- * Author URI: https://github.com/markbooking
+ * Author: naveedulhaq
+ * Author URI: https://github.com/naveedulhaq668-boop
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: mark-booking
